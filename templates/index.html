@@ -1,0 +1,28 @@
+{% extends 'layouts/master_layout.html' %}
+
+{% block title %}Home - My Flask App{% endblock %}
+
+{% block content %}
+    <!-- Build simple dashboard use tailwind CSS -->
+    <div class="min-h-screen bg-gray-100 p-6">
+        <header class="mb-6">
+            <h1 class="text-3xl font-bold text-gray-800">Dashboard</h1>
+        </header>
+        <main>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-4 rounded-lg shadow">
+                    <h2 class="text-xl font-semibold mb-2">Card 1</h2>
+                    <p class="text-gray-600">This is a simple card component.</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow">
+                    <h2 class="text-xl font-semibold mb-2">Card 2</h2>
+                    <p class="text-gray-600">This is another simple card component.</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow">
+                    <h2 class="text-xl font-semibold mb-2">Card 3</h2>
+                    <p class="text-gray-600">This is yet another simple card component.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+{% endblock %}

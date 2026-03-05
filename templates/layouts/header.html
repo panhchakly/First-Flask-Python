@@ -1,0 +1,15 @@
+<!-- Build simple Menu use tailwind CSS -->
+<nav class="bg-white shadow mb-6">
+    <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between h-16">
+            <div class="flex items-center">
+                <a href="#" class="text-xl font-bold text-gray-800">MyApp</a>
+            </div>
+            <div>
+                <a href="{{ url_for('index') }}" class="text-gray-800 hover:text-gray-600 px-3">Home</a>
+                <a href="{{ url_for('about') }}" class="text-gray-800 hover:text-gray-600 px-3">About</a>
+                <a href="{{ url_for('users') }}" class="text-gray-800 hover:text-gray-600 px-3">Users</a>
+            </div>
+        </div>
+    </div>
+</nav>
